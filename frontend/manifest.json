@@ -1,0 +1,16 @@
+{
+  "name": "Gmail Job Tracker",
+  "short_name": "Job Tracker",
+  "description": "Track job application emails from Gmail",
+  "start_url": "/dashboard/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "1254x1254",
+      "type": "image/png"
+    }
+  ]
+}
